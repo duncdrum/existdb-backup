@@ -11,6 +11,13 @@
     <prepare></prepare>
     <finish/>
     <changelog>
+        <change version="2.0.0">
+            <ul xmlns="http://www.w3.org/1999/xhtml">
+                <li>Migrate UI from Polymer 2 to Lit 3 and Web Awesome</li>
+                <li>Replace Bower with npm, Rollup, and Vite</li>
+                <li>Add Cypress component tests and CI workflow</li>
+            </ul>
+        </change>
         <change version="1.1.0">
             <ul xmlns="http://www.w3.org/1999/xhtml">
                 <li>split app layout from backup panel</li>
