@@ -1,0 +1,86 @@
+package.json
+  s_5d54d15ba6a4be::t_23e97bd68e7fe2 2-6,9-46,49-72
+test/cypress/support/e2e.js
+  s_5d54d15ba6a4be::t_819f272bfe4ae7 1
+cypress.config.js
+  s_5d54d15ba6a4be::t_4ad67374c885e4 4-5,8-12,18,20,23-52
+test/cypress/component/01-smoke.cy.js
+  s_5d54d15ba6a4be::t_61739591b96407 1-11,13,21-22,26-32,37,45-46,49
+  s_5d54d15ba6a4be::t_d094be6507026d 47-48,56-57,60,65,72-73
+  s_5d54d15ba6a4be::t_d40e08ace0531a 24,34-35,38-42
+  s_5d54d15ba6a4be::t_f3239dbb2d4cf7 50,52
+  s_5d54d15ba6a4be::t_e83b4185342bf8 66
+  s_5d54d15ba6a4be::t_eff5c260829caa 14,19-20
+scripts/sync-pkg-version.mjs
+  s_5d54d15ba6a4be::t_137a1b7c71214a 8
+  s_5d54d15ba6a4be::t_f58e190b2fa2eb 2,7,10,13
+.releaserc.json
+  s_5d54d15ba6a4be::t_c2260a287b80c0 1-33
+repo.xml
+  s_5d54d15ba6a4be::t_dae659aecf6c2b 14-20
+demo/index.html
+  s_5d54d15ba6a4be::t_ac684568a57209 4-5,7-15,18
+src/existdb-backup.js
+  s_5d54d15ba6a4be::t_60d1ed5ac4d776 133
+  s_5d54d15ba6a4be::t_be8058152df219 161
+  s_5d54d15ba6a4be::t_a0a74792ccf75d 25-32
+  s_5d54d15ba6a4be::t_855b8a5888f79f 71-73
+  s_5d54d15ba6a4be::t_ad9935489f4ac4 168
+  s_5d54d15ba6a4be::t_ab50b0add26b4f 150
+  s_5d54d15ba6a4be::t_eb1cddc224c00d 10,16-17,19,21,23-24,33-36,38,40-41,45-47,50-57,59,61,63,66-68,77-79,83-84,86-87,89-91,97-102,104,106,109,111,113-117,119-132,134-149,151-160,162-167,169,178-180,182,184-185,189-195,197,200-202
+  s_5d54d15ba6a4be::t_be7f0e34beb7ad 11-13
+  s_5d54d15ba6a4be::t_74acab054092d6 175-177,181,183,186-188
+  s_5d54d15ba6a4be::t_a53918e70a961c 170-174
+  s_5d54d15ba6a4be::t_d204528d2db8db 196
+  s_5d54d15ba6a4be::t_604dfa96b57f4d 62
+  s_5d54d15ba6a4be::t_40212dc2bedf9e 198
+index.html
+  s_5d54d15ba6a4be::t_8e77bcbdceff7d 1-2,4-8,10-17,19-20
+vite.config.js
+  s_5d54d15ba6a4be::t_1057a2313b6586 2,4-17
+.github/workflows/ci.yml
+  s_5d54d15ba6a4be::t_782f23567d9af0 1-76
+expath-pkg.xml
+  s_5d54d15ba6a4be::t_5e1dbc9550e79d 2,4
+gulpfile.mjs
+  s_5d54d15ba6a4be::t_5bca244c19ae55 6,8,10-16,19-21,23-25,27-28,30-33,37-40,46-47,50-63,67-69,71-73,75-80,82-83,85-86,88-89,92,94-97,99,101-104,106,108,110-114,117,119-123,126,128-129
+eslint.config.js
+  s_5d54d15ba6a4be::t_0f021f659f7b8f 4-14,16-25
+.gitignore
+  h_ff0005bef58c9d 5-7
+  s_5d54d15ba6a4be::t_833531ba4585ae 3-4,8
+test/cypress/support/component.js
+  s_5d54d15ba6a4be::t_fd2aed89cd1ba0 2-4
+src/existdb-backup-styles.js
+  s_5d54d15ba6a4be::t_04243630304f18 2-53,56-57,60-119
+src/existdb-backup-app.js
+  s_5d54d15ba6a4be::t_11b1d84682cd72 4-62,64-82
+rollup.config.mjs
+  s_5d54d15ba6a4be::t_6aaf5d84ab442e 3,5-9,11-32
+resources/styles/webawesome.css
+  s_5d54d15ba6a4be::t_486e161c00618a 1
+test/cypress/support/component-index.html
+  s_5d54d15ba6a4be::t_de11b8bc9b9a35 10
+  s_5d54d15ba6a4be::t_12713540216aae 1-9,11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "e6f58daea96804de0e2f52e1cf72bf3eaa8dfb88",
+  "prompts": {},
+  "humans": {
+    "h_ff0005bef58c9d": {
+      "author": "duncdrum <d.paterson@me.com>"
+    }
+  },
+  "sessions": {
+    "s_5d54d15ba6a4be": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ff24e29f-a143-4988-8e58-e4bf74ea9072",
+        "model": "default"
+      },
+      "human_author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
